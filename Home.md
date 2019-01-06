@@ -10,4 +10,6 @@ This guide will help you setup a [Raspberry Pi 3 Model B+](https://www.raspberry
 
 [[Edimax AC1750 Driver Installation]]
 
+[[Disable Client on WiFi Interface]]
+
 [[Wifi Repeater]]
