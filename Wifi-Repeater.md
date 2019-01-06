@@ -147,8 +147,10 @@ Uncomment this line:
 Add a masquerade for outbound traffic on eth0:
 
 ``` bash
-sudo iptables -t nat -A  POSTROUTING -o eth0 -j MASQUERADE
+sudo iptables -t nat -A  POSTROUTING -o wlan1 -j MASQUERADE
 ```
+
+> __Note: Use the custom "predicatble' interface name instead of `wlan1`
 
 Save the iptables rule.
 
