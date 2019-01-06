@@ -136,7 +136,8 @@ sudo systemctl start dnsmasq
 
 Edit /etc/sysctl.conf and uncomment this line:
 
-net.ipv4.ip_forward=1
+`net.ipv4.ip_forward=1`
+
 Add a masquerade for outbound traffic on eth0:
 
 ``` bash
@@ -148,7 +149,12 @@ Save the iptables rule.
 ``` bash
 sudo sh -c "iptables-save > /etc/iptables.ipv4.nat"
 ```
-Edit /etc/rc.local and add this just above `exit 0` to install these rules on boot.
+
+Edit `/etc/rc.local` and add this just above `exit 0` to install these rules on boot.
+
+``` bash
+sudo nano /etc/rc.local
+```
 
 ``` bash
 iptables-restore < /etc/iptables.ipv4.nat
