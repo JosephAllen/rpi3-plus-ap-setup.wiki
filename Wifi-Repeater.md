@@ -134,7 +134,13 @@ sudo systemctl start dnsmasq
 
 ### Add routing and masquerade
 
-Edit /etc/sysctl.conf and uncomment this line:
+Edit /etc/sysctl.conf 
+
+``` bash
+sudo nano /etc/sysctl.conf 
+```
+
+Uncomment this line:
 
 `net.ipv4.ip_forward=1`
 
