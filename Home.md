@@ -6,6 +6,8 @@ This guide will help you setup a [Raspberry Pi 3 Model B+](https://www.raspberry
 
 [[Sharing WiFi with Ethernet in Windows 10]]
 
+__Make sure to enable Predictable Names though raspi-config so that the usb devices will get the correct interface name__
+
 [[Connect a Raspberry Pi to a Hidden Wi-Fi Network]]
 
 [[Edimax AC1750 Driver Installation]]
