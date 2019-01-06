@@ -1,5 +1,7 @@
 # Setting Up a Raspberry Pi 3b+ as a Wifi Repeater
 
+Cloned from Raspberry Pi Foundation [Setting up a Raspberry Pi as an access point in a standalone network (NAT)](https://www.raspberrypi.org/documentation/configuration/wireless/access-point.md)
+
 Note that this documentation was tested on a Raspberry Pi 3b+, and it is possible that some USB dongles may need slight changes to their settings. If you are having trouble with a USB wireless dongle, please check the forums.
 
 To add a Raspberry Pi-based access point to an existing network, see this section.
