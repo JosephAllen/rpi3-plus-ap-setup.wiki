@@ -4,7 +4,7 @@ This guide will help you setup a [Raspberry Pi 3 Model B+](https://www.raspberry
 
 > The Raspberry Pi 3 Model B+ has a built in dual band radio supporting 5GHz.
 
-[[Windows 10 - Bridge WiFi with Ethernet]]
+[[Sharing WiFi with Ethernet in Windows 10]]
 
 [[Connect a Raspberry Pi to a Hidden Wi-Fi Network]]
 
