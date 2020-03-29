@@ -1,5 +1,3 @@
-# Sharing WiFi with Ethernet in Windows 10
-
 From [ChrisH_24 Microsoft Community post](https://answers.microsoft.com/en-us/windows/forum/windows_10-networking/how-to-bridge-wifi-with-ethernet-in-windows-10/7c11691c-3ad4-403e-b934-8e7f0d899d5a):
 
 1. Download and install the latest drivers for your Ethernet adapter directly from the manufacturer's web site.
