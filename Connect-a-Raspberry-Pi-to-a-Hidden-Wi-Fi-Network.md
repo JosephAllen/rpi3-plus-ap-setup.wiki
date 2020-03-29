@@ -1,4 +1,4 @@
-# How to Connect a Raspberry Pi to a Hidden WiFi Network
+## How to Connect a Raspberry Pi to a Hidden WiFi Network
 
 ``` bash
 sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
